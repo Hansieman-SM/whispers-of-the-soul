@@ -1182,7 +1182,7 @@
   "2026-11-28-A-acceptance": {
    "date": "2026-11-28",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-28-A-acceptance",
    "metricoolId": 436478480,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=134471361875234120",
@@ -1191,12 +1191,13 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "publicUrl": "https://www.youtube.com/shorts/fAkHhUQ9i7A"
   },
   "2026-11-28-B-twin-flames": {
    "date": "2026-11-28",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-28-B-twin-flames",
    "metricoolId": 436478703,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-2745553866612128623",
@@ -1205,12 +1206,13 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "publicUrl": "https://www.youtube.com/shorts/g2CgmjB_Z1U"
   },
   "2026-11-28-C-spirit-guides": {
    "date": "2026-11-28",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-28-C-spirit-guides",
    "metricoolId": 436478808,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-5289634622707120958",
@@ -1219,7 +1221,8 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "publicUrl": "https://www.youtube.com/shorts/Kv6iTEGOLBk"
   },
   "2026-11-29-A-letting-go": {
    "date": "2026-11-29",
