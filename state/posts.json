@@ -1576,6 +1576,26 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-06-A-acceptance": {
+   "date": "2026-12-06",
+   "slot": "A",
+   "status": "scripted"
+  },
+  "2026-12-06-B-twin-flames": {
+   "date": "2026-12-06",
+   "slot": "B",
+   "status": "scripted"
+  },
+  "2026-12-06-C-spirit-guides": {
+   "date": "2026-12-06",
+   "slot": "C",
+   "status": "scripted"
+  },
+  "2026-12-06-compilation-week-49": {
+   "date": "2026-12-06",
+   "slot": "long",
+   "status": "scripted"
   }
  }
 }
