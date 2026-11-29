@@ -1580,7 +1580,17 @@
   "2026-12-06-A-acceptance": {
    "date": "2026-12-06",
    "slot": "A",
-   "status": "scripted"
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-06-A-acceptance",
+   "metricoolId": 446202423,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=6451372005385977908",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "renderAttempts": 2
   },
   "2026-12-06-B-twin-flames": {
    "date": "2026-12-06",
