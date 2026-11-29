@@ -149,3 +149,6 @@ provider PUBLISHED or ERROR-with-publicUrl). YouTube video id = last part of the
 - 2026-11-29: Hans approved the hook-first A/B test (slot C hook variant, A/B unchanged). The 7 already-scheduled slot C Shorts of
   30 Nov–6 Dec (New York dates) were rewritten as hook variant (`previousTitle` kept in the script), re-rendered and their Metricool posts
   updated in place; the 6 Dec compilation was already rendered with the old versions (left as is). Evaluation scheduled task ~14 Dec.
+- 2026-11-29: Composio YouTube account for this channel connected by Hans (account id `youtube_shiah-parky`, alias whispers-of-the-soul,
+  verified channel UCQm6OQ778XEs7kJ-SoCx_ug). Six playlists created and all 72 published videos added (state/playlists.json).
+  Note: Composio now marks this account as its default YouTube account – always pass the account explicitly.
