@@ -1315,14 +1315,19 @@
    "slot": "C",
    "status": "scheduled",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-30-C-source",
-   "metricoolId": 438436044,
+   "metricoolId": 446304928,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2645055348601538041",
    "attempts": 0,
    "networks": [
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "previousMetricoolIds": [
+    438436044
+   ],
+   "variant": "hook",
+   "note": "2026-11-29 rewritten as hook variant (A/B test), re-rendered, Metricool post updated in place"
   },
   "2026-12-01-A-soul-purpose": {
    "date": "2026-12-01",
@@ -1344,7 +1349,7 @@
    "slot": "C",
    "status": "scheduled",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-01-C-spirit-world",
-   "metricoolId": 439947868,
+   "metricoolId": 446307438,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=1458170879440473451",
    "attempts": 1,
    "uuid": "1458170879440473451",
@@ -1352,7 +1357,12 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "previousMetricoolIds": [
+    439947868
+   ],
+   "variant": "hook",
+   "note": "2026-11-29 rewritten as hook variant (A/B test), re-rendered, Metricool post updated in place"
   },
   "2026-12-01-B-nature": {
    "date": "2026-12-01",
@@ -1405,14 +1415,19 @@
    "status": "scheduled",
    "attempts": 1,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-02-C-parallel-worlds",
-   "metricoolId": 441397933,
+   "metricoolId": 446305419,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-4048222029263321122",
    "uuid": "-4048222029263321122",
    "networks": [
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "previousMetricoolIds": [
+    441397933
+   ],
+   "variant": "hook",
+   "note": "2026-11-29 rewritten as hook variant (A/B test), re-rendered, Metricool post updated in place"
   },
   "2026-12-02-reflection-gentle-dreams": {
    "date": "2026-12-02",
@@ -1464,7 +1479,7 @@
    "slot": "C",
    "status": "scheduled",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-03-C-life-after-death",
-   "metricoolId": 442801059,
+   "metricoolId": 446305430,
    "uuid": "-2172310547729724258",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-2172310547729724258",
    "publishAt": "2026-12-03T18:00:00-05:00",
@@ -1473,7 +1488,12 @@
     "instagram",
     "tiktok"
    ],
-   "attempts": 1
+   "attempts": 1,
+   "previousMetricoolIds": [
+    442801059
+   ],
+   "variant": "hook",
+   "note": "2026-11-29 rewritten as hook variant (A/B test), re-rendered, Metricool post updated in place"
   },
   "2026-12-04-A-inner-knowing": {
    "date": "2026-12-04",
@@ -1512,7 +1532,7 @@
    "slot": "C",
    "status": "scheduled",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-04-C-dreams",
-   "metricoolId": 444058725,
+   "metricoolId": 446305436,
    "uuid": "5817009704183939531",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5817009704183939531",
    "attempts": 0,
@@ -1521,7 +1541,12 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2026-12-04T18:00:00-05:00"
+   "publishAt": "2026-12-04T18:00:00-05:00",
+   "previousMetricoolIds": [
+    444058725
+   ],
+   "variant": "hook",
+   "note": "2026-11-29 rewritten as hook variant (A/B test), re-rendered, Metricool post updated in place"
   },
   "2026-12-04-music-forest-hush": {
    "date": "2026-12-04",
@@ -1572,13 +1597,18 @@
    "status": "scheduled",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-05-C-angels",
-   "metricoolId": 445241157,
+   "metricoolId": 446305446,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=6004432371476679317",
    "networks": [
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "previousMetricoolIds": [
+    445241157
+   ],
+   "variant": "hook",
+   "note": "2026-11-29 rewritten as hook variant (A/B test), re-rendered, Metricool post updated in place"
   },
   "2026-12-06-A-acceptance": {
    "date": "2026-12-06",
@@ -1614,14 +1644,19 @@
    "slot": "C",
    "status": "scheduled",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-06-C-spirit-guides",
-   "metricoolId": 446201365,
+   "metricoolId": 446305455,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8647878975340757105",
    "attempts": 0,
    "networks": [
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "previousMetricoolIds": [
+    446201365
+   ],
+   "variant": "hook",
+   "note": "2026-11-29 rewritten as hook variant (A/B test), re-rendered, Metricool post updated in place"
   },
   "2026-12-06-compilation-week-49": {
    "date": "2026-12-06",
