@@ -27,7 +27,7 @@ def build(sid, tag, at=None, nets=None):
             f"{CFG['aiDisclosure']['descriptionLine']}\n\n" + ' '.join(tags))
     yt_tags = ['spirituality', 'spiritual reflection', 'inner peace', 'soul', CFG['topics'][s['topic']]['name'].lower(), 'whispers of the soul']
     info = {
-        'autoPublish': True, 'draft': False, 'text': text, 'firstCommentText': '', 'descendants': [], 'hasNotReadNotes': False,
+        'autoPublish': True, 'draft': False, 'text': text, 'firstCommentText': s.get('comment', '') if s.get('variant') == 'hook' else '', 'descendants': [], 'hasNotReadNotes': False,
         'shortener': False, 'smartLinkData': {'ids': []}, 'mediaAltText': [],
         'media': [url(sid + '.mp4')],
         'providers': [{'network': n} for n in nets],

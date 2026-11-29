@@ -4,10 +4,14 @@
  "slot": "C",
  "category": "Beyond the Visible",
  "topic": "parallel-worlds",
- "title": "Every Small Choice Opens a Door",
+ "title": "Is There a Version of You Who Chose Differently?",
  "core_idea": "The image of worlds branching with each choice can remind us that even small choices, like a patient answer or a kind word, quietly shape which life unfolds.",
- "text": "There is an old and playful idea that every choice splits the world in two. In one world you turned left, in another you turned right. Whether or not reality works like that, the image holds something worth noticing. We usually imagine that only the big decisions matter. The move, the job, the relationship. But in this picture, the small moments branch too. The patient answer instead of the sharp one. The message you finally send. The pause before you react. Each one might open a slightly different world, a little warmer, a little kinder. You will never see the versions you didn't choose. But you can choose this next small moment as if it mattered. Because in the one world you do get to live, it does.",
- "description": "A gentle reflection using the parallel worlds image to notice how small, kind choices quietly shape the life we live.",
+ "text": "Somewhere, another version of you chose differently. That is the playful idea of parallel worlds: every choice splits reality in two. Whether or not it works like that, the image is useful. Small moments might branch too. The patient answer. The message you finally send. The pause before you react. You will never meet the versions you didn't choose. But this next small moment is yours. And perhaps, right now, another version of you chose differently.",
+ "description": "A short, playful reflection on the parallel worlds image and the small choices that shape the life we live.",
  "cta": true,
- "scene": "nebula"
+ "scene": "nebula",
+ "previousTitle": "Every Small Choice Opens a Door",
+ "hook": "Another version of you chose differently",
+ "comment": "If you could whisper one thing to the version of you who chose differently, what would it be?",
+ "variant": "hook"
 }

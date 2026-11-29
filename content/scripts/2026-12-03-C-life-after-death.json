@@ -4,10 +4,14 @@
  "slot": "C",
  "category": "Beyond the Visible",
  "topic": "life-after-death",
- "title": "The Way You Fold a Towel",
+ "title": "Do You Carry Little Habits From Someone You Lost?",
  "core_idea": "Whatever one believes about an afterlife, the people we have lost often continue in the habits, phrases and kindnesses they passed on to us.",
- "text": "Maybe you fold towels the way your grandmother did. Maybe you hum a song your father always hummed, or say a phrase that was once only his. Small things like these can catch us off guard. Suddenly, someone who is gone feels very close. People hold many different beliefs about what happens after we die. Some trust in a life beyond this one. Some are simply not sure. But almost everyone can recognise this: the people we love leave traces in us. A way of laughing. A habit of kindness. A recipe made by heart. Next time you notice one, you might pause for a moment. In that small gesture, something of them lives on.",
- "description": "A quiet reflection on the small habits and kindnesses that carry our loved ones with us.",
+ "text": "Do you fold towels the way someone you lost once did? Maybe you hum their song, or use a phrase of theirs. People believe many different things about what happens after we die. But almost everyone can recognise this: the people we love leave traces in us. A way of laughing. A habit of kindness. A recipe made by heart. So smile when you notice it. Maybe that is why you fold towels the way they did.",
+ "description": "A short reflection on the small habits that carry our loved ones with us.",
  "cta": true,
- "scene": "moonsea"
+ "scene": "moonsea",
+ "previousTitle": "The Way You Fold a Towel",
+ "hook": "Do you fold towels like someone you lost?",
+ "comment": "What little habit do you carry from someone you love?",
+ "variant": "hook"
 }

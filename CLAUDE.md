@@ -34,6 +34,20 @@ Metricool brands (7823324, 7587077) or posts. Our brand: 7965951.
 - 88–128 words (≈ 36–52 s incl. outro). Title ≤ 90 chars, no clickbait, no ALL CAPS. `description`: 1–2 calm sentences.
 - Since 2026-11-13 EVERY video ends with "Subscribe for daily whispers" under the slogan (`outroCta` in config, Hans's request). Set `"cta": true` in new scripts (field kept for history).
 
+## Experiment hook-first (A/B test approved by Hans 2026-11-29)
+Organic reach was low (most early views were ads; viewers swiped away after 2–20 s). Test: **slot C (18:00 New York) is made as
+the hook variant**, slots A and B stay exactly as before, so the two can be compared. Settings: `config/channel.json` → `experiment`.
+- Applies to every slot C script dated on/after `experiment.from` (2026-11-30). `wots.plan` marks these with `"variant": "hook"`.
+  Keep making slot C as hook variant after `experiment.to` too, until Hans decides (the evaluation task reports on ~14 Dec).
+- Extra script fields: `"variant": "hook"`, `"hook"` (≤ 44 chars, ≤ 8 words, shown big in gold for the first 2.8 s, max 2 lines;
+  a direct line that speaks to the viewer – a question or a recognisable moment, never clickbait, never a promise, never ALL CAPS),
+  `"comment"` (one gentle question that invites a reply, ends with "?", ≤ 150 chars; posted as Metricool firstCommentText).
+- Text: **50–78 words** (≈ 22–33 s). The FIRST spoken sentence lands the hook immediately (no slow scene-setting), then one clear
+  thought, then an ending that flows back into the opening (repeat or echo the hook) so the Short loops. Title: phrase it as a gentle
+  question where it is natural (≤ 90 chars). Every other content rule applies unchanged (belief framing, no promises, no pressure).
+- textcheck/qc know the variant (word range, hook/comment fields, duration 18–40 s). Render: `wots/render.py` draws the hook (HOOK_Y).
+- Subscribe outro stays on every video (Hans).
+
 ## Script file
 `content/scripts/<date>-<slot>-<topic>.json`:
 `{"id","date","slot","category","topic","title","core_idea","text","description","cta"}` (optional `"scene"` from the topic's scene list).
@@ -117,3 +131,6 @@ produced at least 3 days before they go live; failed render → one fix, still f
 - 2026-11-13: Hans asked for a subscribe call at the end of every video. render.py now always shows `outroCta` ("Subscribe for daily whispers") under the slogan; applies to every newly rendered video.
 - 2026-11-13: Hans approved re-rendering the 21 already-scheduled Shorts (13–19 Nov) with the subscribe outro (workflow_dispatch run 43379886132).
   All 21 Metricool posts updated in place (same times/captions, new media); new Metricool ids in state (`previousMetricoolIds` kept).
+- 2026-11-29: Hans approved the hook-first A/B test (slot C hook variant, A/B unchanged). The 7 already-scheduled slot C Shorts of
+  30 Nov–6 Dec (New York dates) were rewritten as hook variant (`previousTitle` kept in the script), re-rendered and their Metricool posts
+  updated in place; the 6 Dec compilation was already rendered with the old versions (left as is). Evaluation scheduled task ~14 Dec.

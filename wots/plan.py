@@ -37,7 +37,9 @@ def plan(days=7, start=None):
             topics = CFG['categories'][s['category']]
             topic = min(topics, key=lambda t: (last.get(t, '0000'), topics.index(t)))
             last[topic] = day.isoformat()
-            missing.append({'date': day.isoformat(), 'slot': s['slot'], 'time': s['time'], 'timezone': CFG['schedule']['timezone'],
+            ex = CFG.get('experiment') or {}
+            variant = 'hook' if ex.get('slot') == s['slot'] and day.isoformat() >= ex.get('from', '9999') else 'standard'
+            missing.append({'variant': variant, 'date': day.isoformat(), 'slot': s['slot'], 'time': s['time'], 'timezone': CFG['schedule']['timezone'],
                             'category': s['category'], 'topic': topic, 'topicName': CFG['topics'][topic]['name'],
                             'id': f"{day.isoformat()}-{s['slot']}-{topic}"})
     recent = {}
@@ -46,6 +48,7 @@ def plan(days=7, start=None):
     n_cta = sum(1 for a in arch if a.get('cta'))
     return {'now': now.isoformat(timespec='minutes'), 'missing': missing,
             'recentByTopic': {t: recent.get(t, [])[-12:] for t in {m['topic'] for m in missing}},
+            'variantHint': 'variant "hook" = see CLAUDE.md "Experiment hook-first" (fields variant/hook/comment, 50-78 words, loop ending)',
             'ctaHint': 'every video now ends with the subscribe line automatically; set "cta": true in new scripts'}
 
 

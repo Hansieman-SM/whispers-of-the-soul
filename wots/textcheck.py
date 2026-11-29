@@ -43,9 +43,24 @@ def archive():
 def check(s, arch):
     errs = []
     v = CFG['video']
+    ex = CFG.get('experiment') or {}
+    hook_variant = s.get('variant') == 'hook'
+    lo, hi = (ex['minWords'], ex['maxWords']) if hook_variant else (v['minWords'], v['maxWords'])
     n = len(words(s.get('text', '')))
-    if not (v['minWords'] <= n <= v['maxWords']):
-        errs.append(f'length {n} words (allowed {v["minWords"]}-{v["maxWords"]})')
+    if not (lo <= n <= hi):
+        errs.append(f'length {n} words (allowed {lo}-{hi})')
+    if hook_variant:
+        hk, cm = s.get('hook', '').strip(), s.get('comment', '').strip()
+        if not hk:
+            errs.append('hook variant needs field "hook" (big on-screen line for the first seconds)')
+        elif len(hk) > ex['hookMaxChars'] or len(words(hk)) > ex['hookMaxWords']:
+            errs.append(f'hook too long ({len(hk)} chars / {len(words(hk))} words, max {ex["hookMaxChars"]} / {ex["hookMaxWords"]})')
+        if hk and hk.upper() == hk:
+            errs.append('hook in ALL CAPS')
+        if not cm or not cm.endswith('?') or len(cm) > 150:
+            errs.append('hook variant needs field "comment": one gentle question, ends with "?", max 150 chars')
+    elif s.get('hook') or s.get('variant'):
+        errs.append('unknown variant / hook field without "variant": "hook"')
     for k in ('id', 'topic', 'title', 'text', 'core_idea', 'description'):
         if not s.get(k):
             errs.append(f'missing field {k}')
@@ -53,7 +68,7 @@ def check(s, arch):
         errs.append(f'unknown topic {s.get("topic")}')
     if len(s.get('title', '')) > 90:
         errs.append('title longer than 90 characters')
-    low = s.get('text', '').lower() + ' ' + s.get('title', '').lower() + ' ' + s.get('description', '').lower()
+    low = ' '.join(s.get(k, '').lower() for k in ('text', 'title', 'description', 'hook', 'comment'))
     for p in BANNED:
         if re.search(p, low):
             errs.append(f'banned phrase /{p}/')

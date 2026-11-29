@@ -20,7 +20,9 @@ def qc(mp4):
     meta_p0 = mp4.replace('.mp4', '.meta.json')
     if os.path.exists(meta_p0) and json.load(open(meta_p0)).get('long'):
         return qc_long(mp4, json.load(open(meta_p0)), v, a, dur, info)
-    vc = CFG['video']
+    vc = dict(CFG['video'])
+    if os.path.exists(meta_p0) and json.load(open(meta_p0)).get('variant') == 'hook':
+        ex = CFG['experiment']; vc.update(minSeconds=ex['minSeconds'], maxSeconds=ex['maxSeconds'])
     if (v['width'], v['height']) != (vc['width'], vc['height']): errs.append('wrong resolution')
     if v['r_frame_rate'] != f"{vc['fps']}/1": errs.append('wrong frame rate')
     if not a: errs.append('no audio')
