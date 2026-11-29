@@ -55,6 +55,22 @@ def check(s, arch):
             errs.append('hook variant needs field "hook" (big on-screen line for the first seconds)')
         elif len(hk) > ex['hookMaxChars'] or len(words(hk)) > ex['hookMaxWords']:
             errs.append(f'hook too long ({len(hk)} chars / {len(words(hk))} words, max {ex["hookMaxChars"]} / {ex["hookMaxWords"]})')
+        if hk:
+            from PIL import ImageFont
+            hf = ImageFont.truetype(os.path.join(ROOT, 'fonts', 'CormorantGaramond[wght].ttf'), 92)
+            try:
+                hf.set_variation_by_name('Bold')
+            except Exception:
+                pass
+            ln, cur = 1, ''
+            for w in hk.split():
+                test = (cur + ' ' + w).strip()
+                if hf.getlength(test) <= 860 or not cur:
+                    cur = test
+                else:
+                    ln += 1; cur = w
+            if ln > 2:
+                errs.append(f'hook needs {ln} lines on screen (max 2): shorten it')
         if hk and hk.upper() == hk:
             errs.append('hook in ALL CAPS')
         if not cm or not cm.endswith('?') or len(cm) > 150:
