@@ -115,6 +115,21 @@ LOOK at `<id>_sheet.jpg` and the thumbnail. Then `python3 -m wots.postdata <id>`
 createScheduledPost (YouTube). Save the Metricool id in `state/posts.json` under the id (`"slot": "long"`). Keep the next long videos
 produced at least 3 days before they go live; failed render → one fix, still failing → tell Hans, never schedule a failed video.
 
+## Playlists (separate scheduled task "Whispers afspeellijsten", set up 2026-11-29)
+Metricool cannot add videos to playlists, so a separate daily task does it through Composio (YouTube toolkit, connected account
+alias `whispers-of-the-soul` = channel UCQm6OQ778XEs7kJ-SoCx_ug – NEVER the default account, which is Toet Toet). The production
+task does not touch playlists. Playlists (public; create once if missing, ids stored in `state/playlists.json`):
+| playlist title | what goes in |
+|---|---|
+| Inner Wisdom – Short Spiritual Reflections | Shorts slot A (topics inner-knowing, soul-purpose, acceptance, letting-go) |
+| Soul Connections – Soulmates, Nature & Animals | Shorts slot B |
+| Beyond the Visible – Angels, Dreams & the Spirit World | Shorts slot C (and the 2026-11-08 launch Shorts by their topic's category) |
+| Guided Reflections & Meditations | long `reflection` |
+| Calm Music for Sleep, Rest & Meditation | long `music` |
+| Weekly Whispers – Calm Spiritual Compilations | long `compilation` |
+Each video is added once (`state/playlists.json` → `added: {youtubeVideoId: playlistKey}`), only after it is published (YouTube
+provider PUBLISHED or ERROR-with-publicUrl). YouTube video id = last part of the provider publicUrl.
+
 ## State
 `state/posts.json`: `{"posts": {"<id>": {"date","slot","status": "scripted|rendered|scheduled|published|failed","release","metricoolId","plannerUrl","attempts"}}}`
 
