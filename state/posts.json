@@ -1227,7 +1227,7 @@
   "2026-11-29-A-letting-go": {
    "date": "2026-11-29",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-29-A-letting-go",
    "metricoolId": 437363387,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3583793686328292854",
@@ -1242,7 +1242,7 @@
   "2026-11-29-B-animals": {
    "date": "2026-11-29",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-29-B-animals",
    "metricoolId": 437363543,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5727556791339665548",
@@ -1257,7 +1257,7 @@
   "2026-11-29-C-past-lives": {
    "date": "2026-11-29",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-29-C-past-lives",
    "metricoolId": 437363612,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-6986482217022894773",
@@ -1272,7 +1272,7 @@
   "2026-11-29-compilation-week-48": {
    "date": "2026-11-29",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-29-compilation-week-48",
    "metricoolId": 437385923,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=1750264169327773230",
@@ -1670,20 +1670,44 @@
   "2026-12-07-A-letting-go": {
    "date": "2026-12-07",
    "slot": "A",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-07-A-letting-go",
+   "metricoolId": 447333340,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-7687988144930077085",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   },
   "2026-12-07-B-animals": {
    "date": "2026-12-07",
    "slot": "B",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-07-B-animals",
+   "metricoolId": 447333526,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8278190953299163036",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   },
   "2026-12-07-C-past-lives": {
    "date": "2026-12-07",
    "slot": "C",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-07-C-past-lives",
+   "metricoolId": 447333749,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5465952814584253014",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
