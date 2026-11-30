@@ -1666,6 +1666,24 @@
    "metricoolId": 446201413,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-246394583829819775",
    "attempts": 0
+  },
+  "2026-12-07-A-letting-go": {
+   "date": "2026-12-07",
+   "slot": "A",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-07-B-animals": {
+   "date": "2026-12-07",
+   "slot": "B",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-07-C-past-lives": {
+   "date": "2026-12-07",
+   "slot": "C",
+   "status": "scripted",
+   "attempts": 0
   }
  }
 }
