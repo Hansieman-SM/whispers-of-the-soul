@@ -1726,8 +1726,16 @@
   "2026-12-08-B-soulmates": {
    "date": "2026-12-08",
    "slot": "B",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 1,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-08-B-soulmates",
+   "metricoolId": 449020975,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2956972793502517573",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   },
   "2026-12-08-C-source": {
    "date": "2026-12-08",
