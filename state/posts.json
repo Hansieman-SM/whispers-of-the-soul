@@ -1285,7 +1285,7 @@
   "2026-11-30-A-inner-knowing": {
    "date": "2026-11-30",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-30-A-inner-knowing",
    "metricoolId": 438435558,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=3087829922296907417",
@@ -1299,7 +1299,7 @@
   "2026-11-30-B-soulmates": {
    "date": "2026-11-30",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-30-B-soulmates",
    "metricoolId": 438435824,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-7755270008274927096",
@@ -1313,7 +1313,7 @@
   "2026-11-30-C-source": {
    "date": "2026-11-30",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-11-30-C-source",
    "metricoolId": 446304928,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2645055348601538041",
@@ -1708,6 +1708,24 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-08-A-inner-knowing": {
+   "date": "2026-12-08",
+   "slot": "A",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-08-B-soulmates": {
+   "date": "2026-12-08",
+   "slot": "B",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-08-C-source": {
+   "date": "2026-12-08",
+   "slot": "C",
+   "status": "scripted",
+   "attempts": 0
   }
  }
 }
