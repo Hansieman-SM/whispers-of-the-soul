@@ -1750,6 +1750,51 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-09-B-nature": {
+   "date": "2026-12-09",
+   "slot": "B",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-09-B-nature",
+   "metricoolId": 450622037,
+   "uuid": "-1678682053151603316",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-1678682053151603316",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-09-C-spirit-world": {
+   "date": "2026-12-09",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-09-C-spirit-world",
+   "metricoolId": 450622057,
+   "uuid": "-7883436977683019442",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-7883436977683019442",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-09-reflection-making-peace": {
+   "date": "2026-12-09",
+   "slot": "long",
+   "kind": "reflection",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-09-reflection-making-peace",
+   "metricoolId": 450622095,
+   "uuid": "6429293638998902814",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=6429293638998902814",
+   "publishAt": "2026-12-09T20:00:00-05:00",
+   "networks": [
+    "youtube"
+   ],
+   "attempts": 0
   }
  }
 }
