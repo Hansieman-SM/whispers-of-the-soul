@@ -1795,6 +1795,21 @@
     "youtube"
    ],
    "attempts": 0
+  },
+  "2026-12-09-A-soul-purpose": {
+   "date": "2026-12-09",
+   "slot": "A",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-09-A-soul-purpose",
+   "metricoolId": 450626790,
+   "uuid": "5887276571058127335",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5887276571058127335",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
