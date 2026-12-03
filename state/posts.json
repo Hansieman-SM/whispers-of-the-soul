@@ -1382,7 +1382,7 @@
   "2026-12-02-A-acceptance": {
    "date": "2026-12-02",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 1,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-02-A-acceptance",
    "metricoolId": 441397319,
@@ -1397,7 +1397,7 @@
   "2026-12-02-B-twin-flames": {
    "date": "2026-12-02",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 1,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-02-B-twin-flames",
    "metricoolId": 441397633,
@@ -1412,7 +1412,7 @@
   "2026-12-02-C-parallel-worlds": {
    "date": "2026-12-02",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 1,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-02-C-parallel-worlds",
    "metricoolId": 446305419,
@@ -1432,7 +1432,7 @@
   "2026-12-02-reflection-gentle-dreams": {
    "date": "2026-12-02",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 1,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-02-reflection-gentle-dreams",
    "metricoolId": 441402678,
@@ -1805,6 +1805,51 @@
    "metricoolId": 450626790,
    "uuid": "5887276571058127335",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5887276571058127335",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-10-A-acceptance": {
+   "date": "2026-12-10",
+   "slot": "A",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-10-A-acceptance",
+   "metricoolId": 452167193,
+   "uuid": "1801329167936801268",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=1801329167936801268",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-10-B-twin-flames": {
+   "date": "2026-12-10",
+   "slot": "B",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-10-B-twin-flames",
+   "metricoolId": 452167422,
+   "uuid": "-1345263742353587310",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-1345263742353587310",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-10-C-parallel-worlds": {
+   "date": "2026-12-10",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-10-C-parallel-worlds",
+   "metricoolId": 452167568,
+   "uuid": "2161774928782771078",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2161774928782771078",
    "networks": [
     "youtube",
     "instagram",
