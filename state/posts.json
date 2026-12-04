@@ -1855,6 +1855,51 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-11-A-letting-go": {
+   "date": "2026-12-11",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-11-A-letting-go",
+   "metricoolId": 453745189,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=3501814630700895652",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "uuid": "3501814630700895652"
+  },
+  "2026-12-11-B-animals": {
+   "date": "2026-12-11",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-11-B-animals",
+   "metricoolId": 453745455,
+   "uuid": "1529805264190261199",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=1529805264190261199",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-11-C-life-after-death": {
+   "date": "2026-12-11",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-11-C-life-after-death",
+   "metricoolId": 453745637,
+   "uuid": "6139653652332429648",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=6139653652332429648",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
