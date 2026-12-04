@@ -1900,6 +1900,21 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-11-music-quiet-cosmos": {
+   "date": "2026-12-11",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-11-music-quiet-cosmos",
+   "metricoolId": 453751753,
+   "uuid": "5672742551154609250",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5672742551154609250",
+   "attempts": 0,
+   "kind": "music",
+   "networks": [
+    "youtube"
+   ],
+   "publishAt": "2026-12-11T21:00:00-05:00"
   }
  }
 }
