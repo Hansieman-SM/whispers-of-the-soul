@@ -1498,7 +1498,7 @@
   "2026-12-04-A-inner-knowing": {
    "date": "2026-12-04",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-04-A-inner-knowing",
    "metricoolId": 444058681,
    "uuid": "4610847284332220173",
@@ -1514,7 +1514,7 @@
   "2026-12-04-B-soulmates": {
    "date": "2026-12-04",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-04-B-soulmates",
    "metricoolId": 444058701,
    "uuid": "-6817722526386995156",
@@ -1530,7 +1530,7 @@
   "2026-12-04-C-dreams": {
    "date": "2026-12-04",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-04-C-dreams",
    "metricoolId": 446305436,
    "uuid": "5817009704183939531",
@@ -1552,7 +1552,7 @@
    "date": "2026-12-04",
    "slot": "long",
    "kind": "music",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-04-music-forest-hush",
    "metricoolId": 444062622,
    "uuid": "-7066857094448004305",
@@ -1945,6 +1945,21 @@
     "tiktok"
    ],
    "uuid": "6688097656095786762"
+  },
+  "2026-12-12-C-dreams": {
+   "date": "2026-12-12",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-12-C-dreams",
+   "metricoolId": 455174159,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3859864988940284545",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "uuid": "-3859864988940284545"
   }
  }
 }
