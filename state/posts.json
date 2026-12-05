@@ -1915,6 +1915,36 @@
     "youtube"
    ],
    "publishAt": "2026-12-11T21:00:00-05:00"
+  },
+  "2026-12-12-A-inner-knowing": {
+   "date": "2026-12-12",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-12-A-inner-knowing",
+   "metricoolId": 455172780,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-2014597206042786428",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "uuid": "-2014597206042786428"
+  },
+  "2026-12-12-B-soulmates": {
+   "date": "2026-12-12",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-12-B-soulmates",
+   "metricoolId": 455172788,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=6688097656095786762",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "uuid": "6688097656095786762"
   }
  }
 }
