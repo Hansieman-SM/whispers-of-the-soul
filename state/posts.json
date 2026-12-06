@@ -1975,6 +1975,45 @@
     "tiktok"
    ],
    "uuid": "6730056445089304523"
+  },
+  "2026-12-13-A-soul-purpose": {
+   "date": "2026-12-13",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-13-A-soul-purpose",
+   "metricoolId": 456172105,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-2143302658920658131",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "uuid": "-2143302658920658131"
+  },
+  "2026-12-13-B-nature": {
+   "date": "2026-12-13",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-13-B-nature",
+   "metricoolId": 456172331,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=4205143010474610124",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "uuid": "4205143010474610124"
+  },
+  "2026-12-13-compilation-week-50": {
+   "date": "2026-12-13",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-13-compilation-week-50",
+   "metricoolId": 456172530,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3647813351801076952",
+   "attempts": 0
   }
  }
 }
