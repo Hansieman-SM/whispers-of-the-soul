@@ -1960,6 +1960,21 @@
     "tiktok"
    ],
    "uuid": "-3859864988940284545"
+  },
+  "2026-12-13-C-angels": {
+   "date": "2026-12-13",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-13-C-angels",
+   "metricoolId": 456170017,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=6730056445089304523",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "uuid": "6730056445089304523"
   }
  }
 }
