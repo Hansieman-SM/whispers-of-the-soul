@@ -2014,6 +2014,54 @@
    "metricoolId": 456172530,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3647813351801076952",
    "attempts": 0
+  },
+  "2026-12-14-A-acceptance": {
+   "date": "2026-12-14",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-14-A-acceptance",
+   "metricoolId": 457357725,
+   "uuid": "-7002704132989170287",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-7002704132989170287",
+   "publishAt": "2026-12-14T06:30:00 America/New_York",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "attempts": 0
+  },
+  "2026-12-14-B-twin-flames": {
+   "date": "2026-12-14",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-14-B-twin-flames",
+   "metricoolId": 457357756,
+   "uuid": "-2478979992861654400",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-2478979992861654400",
+   "publishAt": "2026-12-14T12:00:00 America/New_York",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "attempts": 0
+  },
+  "2026-12-14-C-spirit-guides": {
+   "date": "2026-12-14",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-14-C-spirit-guides",
+   "metricoolId": 457357781,
+   "uuid": "-1352792201937269627",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-1352792201937269627",
+   "publishAt": "2026-12-14T18:00:00 America/New_York",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "attempts": 0
   }
  }
 }
