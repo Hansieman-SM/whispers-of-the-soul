@@ -1613,7 +1613,7 @@
   "2026-12-06-A-acceptance": {
    "date": "2026-12-06",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-06-A-acceptance",
    "metricoolId": 446202423,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=6451372005385977908",
@@ -1628,7 +1628,7 @@
   "2026-12-06-B-twin-flames": {
    "date": "2026-12-06",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-06-B-twin-flames",
    "metricoolId": 446201350,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=7049505132517868849",
@@ -1642,7 +1642,7 @@
   "2026-12-06-C-spirit-guides": {
    "date": "2026-12-06",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-06-C-spirit-guides",
    "metricoolId": 446305455,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8647878975340757105",
@@ -1661,7 +1661,7 @@
   "2026-12-06-compilation-week-49": {
    "date": "2026-12-06",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-06-compilation-week-49",
    "metricoolId": 446201413,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-246394583829819775",
