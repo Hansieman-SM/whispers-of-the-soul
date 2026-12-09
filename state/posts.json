@@ -2155,6 +2155,19 @@
     "tiktok"
    ],
    "publishAt": "2026-12-16T18:00:00 America/New_York"
+  },
+  "2026-12-16-reflection-looking-back": {
+   "date": "2026-12-16",
+   "slot": "long",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-16-reflection-looking-back",
+   "metricoolId": 460472579,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-1402273425474499835",
+   "networks": [
+    "youtube"
+   ],
+   "publishAt": "2026-12-16T20:00:00-05:00"
   }
  }
 }
