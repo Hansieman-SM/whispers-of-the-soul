@@ -1712,7 +1712,7 @@
   "2026-12-08-A-inner-knowing": {
    "date": "2026-12-08",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-08-A-inner-knowing",
    "metricoolId": 449018593,
@@ -1726,7 +1726,7 @@
   "2026-12-08-B-soulmates": {
    "date": "2026-12-08",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 1,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-08-B-soulmates",
    "metricoolId": 449020975,
@@ -1740,7 +1740,7 @@
   "2026-12-08-C-source": {
    "date": "2026-12-08",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-08-C-source",
    "metricoolId": 449018624,
@@ -2110,6 +2110,51 @@
     "tiktok"
    ],
    "attempts": 0
+  },
+  "2026-12-16-A-inner-knowing": {
+   "date": "2026-12-16",
+   "slot": "A",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-16-A-inner-knowing",
+   "metricoolId": 460469510,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5725298081186465470",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-16T06:30:00 America/New_York"
+  },
+  "2026-12-16-B-soulmates": {
+   "date": "2026-12-16",
+   "slot": "B",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-16-B-soulmates",
+   "metricoolId": 460469749,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3340268387940414202",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-16T12:00:00 America/New_York"
+  },
+  "2026-12-16-C-source": {
+   "date": "2026-12-16",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-16-C-source",
+   "metricoolId": 460469963,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-6222261160310913994",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-16T18:00:00 America/New_York"
   }
  }
 }
