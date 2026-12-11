@@ -2217,6 +2217,64 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-18-B-twin-flames": {
+   "date": "2026-12-18",
+   "slot": "B",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-18-B-twin-flames",
+   "metricoolId": 463586811,
+   "uuid": "-8285549564018932626",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8285549564018932626",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-18-C-parallel-worlds": {
+   "date": "2026-12-18",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-18-C-parallel-worlds",
+   "metricoolId": 463586835,
+   "uuid": "-6143734538112645236",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-6143734538112645236",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-18-music-before-the-dawn": {
+   "date": "2026-12-18",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-18-music-before-the-dawn",
+   "metricoolId": 463586980,
+   "uuid": "3734964031447843721",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=3734964031447843721",
+   "attempts": 0,
+   "kind": "music",
+   "networks": [
+    "youtube"
+   ],
+   "publishAt": "2026-12-18T21:00:00-05:00"
+  },
+  "2026-12-18-A-acceptance": {
+   "date": "2026-12-18",
+   "slot": "A",
+   "status": "scripted",
+   "attempts": 1,
+   "release": null,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "note": "render 1 failed QC (caption too fast); fixed + re-pushed"
   }
  }
 }
