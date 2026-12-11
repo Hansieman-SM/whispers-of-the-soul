@@ -1818,7 +1818,7 @@
   "2026-12-10-A-acceptance": {
    "date": "2026-12-10",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-10-A-acceptance",
    "metricoolId": 452167193,
@@ -1828,12 +1828,13 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "youtubeVideoId": "J-km9zkFgqA"
   },
   "2026-12-10-B-twin-flames": {
    "date": "2026-12-10",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-10-B-twin-flames",
    "metricoolId": 452167422,
@@ -1843,12 +1844,13 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "youtubeVideoId": "yRz_vJ8Njz0"
   },
   "2026-12-10-C-parallel-worlds": {
    "date": "2026-12-10",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-10-C-parallel-worlds",
    "metricoolId": 452167568,
@@ -1858,7 +1860,8 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "youtubeVideoId": "6wbXnXNZz2E"
   },
   "2026-12-11-A-letting-go": {
    "date": "2026-12-11",
