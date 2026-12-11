@@ -2266,15 +2266,18 @@
   "2026-12-18-A-acceptance": {
    "date": "2026-12-18",
    "slot": "A",
-   "status": "scripted",
-   "attempts": 1,
-   "release": null,
+   "status": "scheduled",
+   "attempts": 0,
+   "renderAttempts": 2,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-18-A-acceptance",
+   "metricoolId": 463590593,
+   "uuid": "-8028430839686738809",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8028430839686738809",
    "networks": [
     "youtube",
     "instagram",
     "tiktok"
-   ],
-   "note": "render 1 failed QC (caption too fast); fixed + re-pushed"
+   ]
   }
  }
 }
