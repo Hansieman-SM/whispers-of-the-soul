@@ -2308,6 +2308,22 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-19-A-letting-go": {
+   "date": "2026-12-19",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-19-A-letting-go",
+   "metricoolId": 464965850,
+   "uuid": "8435342230545514821",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8435342230545514821",
+   "attempts": 1,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "note": "first render failed QC (caption too fast), text adjusted and re-rendered"
   }
  }
 }
