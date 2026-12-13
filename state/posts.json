@@ -2369,6 +2369,16 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-20-compilation-week-51": {
+   "date": "2026-12-20",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-20-compilation-week-51",
+   "metricoolId": 466005917,
+   "uuid": "2179782963785453295",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2179782963785453295",
+   "attempts": 0
   }
  }
 }
