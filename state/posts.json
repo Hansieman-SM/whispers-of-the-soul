@@ -2324,6 +2324,51 @@
     "tiktok"
    ],
    "note": "first render failed QC (caption too fast), text adjusted and re-rendered"
+  },
+  "2026-12-20-A-inner-knowing": {
+   "date": "2026-12-20",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-20-A-inner-knowing",
+   "metricoolId": 466004442,
+   "uuid": "-8540649202776847702",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8540649202776847702",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-20-B-soulmates": {
+   "date": "2026-12-20",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-20-B-soulmates",
+   "metricoolId": 466004649,
+   "uuid": "-6333016011916097198",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-6333016011916097198",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-20-C-dreams": {
+   "date": "2026-12-20",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-20-C-dreams",
+   "metricoolId": 466004753,
+   "uuid": "9139775101418423496",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=9139775101418423496",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
