@@ -2379,6 +2379,36 @@
    "uuid": "2179782963785453295",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2179782963785453295",
    "attempts": 0
+  },
+  "2026-12-21-A-soul-purpose": {
+   "date": "2026-12-21",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-21-A-soul-purpose",
+   "metricoolId": 467283112,
+   "uuid": "2139092709687774329",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2139092709687774329",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-21-B-nature": {
+   "date": "2026-12-21",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-21-B-nature",
+   "metricoolId": 467283377,
+   "uuid": "-3839355420461281307",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3839355420461281307",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
