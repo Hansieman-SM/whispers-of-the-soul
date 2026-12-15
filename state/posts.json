@@ -2439,6 +2439,36 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-22-A-acceptance": {
+   "date": "2026-12-22",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-22-A-acceptance",
+   "metricoolId": 469062055,
+   "uuid": "-8854015803689514954",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8854015803689514954",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2026-12-22-B-twin-flames": {
+   "date": "2026-12-22",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-22-B-twin-flames",
+   "metricoolId": 469062216,
+   "uuid": "5646763685670373295",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5646763685670373295",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
