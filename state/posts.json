@@ -2073,7 +2073,7 @@
   "2026-12-15-A-letting-go": {
    "date": "2026-12-15",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-15-A-letting-go",
    "metricoolId": 458980682,
    "uuid": "1992591191920492741",
@@ -2089,7 +2089,7 @@
   "2026-12-15-B-animals": {
    "date": "2026-12-15",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-15-B-animals",
    "metricoolId": 458980921,
    "uuid": "611530660646568564",
@@ -2105,7 +2105,7 @@
   "2026-12-15-C-past-lives": {
    "date": "2026-12-15",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-15-C-past-lives",
    "metricoolId": 458981142,
    "uuid": "6073139574538453837",
