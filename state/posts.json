@@ -2501,6 +2501,22 @@
     "tiktok"
    ],
    "publishAt": "2026-12-23T18:00:00-05:00"
+  },
+  "2026-12-23-A-letting-go": {
+   "date": "2026-12-23",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-A-letting-go",
+   "metricoolId": 470760800,
+   "uuid": "-8951705365996288652",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8951705365996288652",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-23T06:30:00-05:00"
   }
  }
 }
