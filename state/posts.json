@@ -2469,6 +2469,38 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-23-B-animals": {
+   "date": "2026-12-23",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-B-animals",
+   "metricoolId": 470754845,
+   "uuid": "4348352966291964566",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=4348352966291964566",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-23T12:00:00-05:00"
+  },
+  "2026-12-23-C-past-lives": {
+   "date": "2026-12-23",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-C-past-lives",
+   "metricoolId": 470754874,
+   "uuid": "3580472185968805710",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=3580472185968805710",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-23T18:00:00-05:00"
   }
  }
 }
