@@ -2517,6 +2517,20 @@
     "tiktok"
    ],
    "publishAt": "2026-12-23T06:30:00-05:00"
+  },
+  "2026-12-23-reflection-still-point": {
+   "date": "2026-12-23",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-reflection-still-point",
+   "metricoolId": 470771101,
+   "uuid": "321002344400768458",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=321002344400768458",
+   "attempts": 0,
+   "networks": [
+    "youtube"
+   ],
+   "publishAt": "2026-12-23T20:00:00-05:00"
   }
  }
 }
