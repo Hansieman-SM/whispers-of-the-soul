@@ -2121,7 +2121,7 @@
   "2026-12-16-A-inner-knowing": {
    "date": "2026-12-16",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-16-A-inner-knowing",
    "metricoolId": 460469510,
@@ -2131,12 +2131,18 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2026-12-16T06:30:00 America/New_York"
+   "publishAt": "2026-12-16T06:30:00 America/New_York",
+   "youtubeVideoId": "iELC047JZk8",
+   "networkStatus": {
+    "youtube": "PUBLISHED",
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED"
+   }
   },
   "2026-12-16-B-soulmates": {
    "date": "2026-12-16",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-16-B-soulmates",
    "metricoolId": 460469749,
@@ -2146,12 +2152,18 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2026-12-16T12:00:00 America/New_York"
+   "publishAt": "2026-12-16T12:00:00 America/New_York",
+   "youtubeVideoId": "E124A41m1uo",
+   "networkStatus": {
+    "youtube": "PUBLISHED",
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED"
+   }
   },
   "2026-12-16-C-source": {
    "date": "2026-12-16",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-16-C-source",
    "metricoolId": 460469963,
@@ -2161,12 +2173,18 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2026-12-16T18:00:00 America/New_York"
+   "publishAt": "2026-12-16T18:00:00 America/New_York",
+   "youtubeVideoId": "Q39Y3_uwwIo",
+   "networkStatus": {
+    "youtube": "PUBLISHED",
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED"
+   }
   },
   "2026-12-16-reflection-looking-back": {
    "date": "2026-12-16",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-16-reflection-looking-back",
    "metricoolId": 460472579,
@@ -2174,7 +2192,11 @@
    "networks": [
     "youtube"
    ],
-   "publishAt": "2026-12-16T20:00:00-05:00"
+   "publishAt": "2026-12-16T20:00:00-05:00",
+   "youtubeVideoId": "11llaTFuIgA",
+   "networkStatus": {
+    "youtube": "PUBLISHED"
+   }
   },
   "2026-12-17-A-soul-purpose": {
    "date": "2026-12-17",
