@@ -2563,6 +2563,23 @@
     "tiktok"
    ],
    "publishAt": "2026-12-24T18:00:00-05:00"
+  },
+  "2026-12-24-A-inner-knowing": {
+   "date": "2026-12-24",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-24-A-inner-knowing",
+   "metricoolId": 472450388,
+   "uuid": "8528052702311108293",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8528052702311108293",
+   "attempts": 1,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-24T06:30:00-05:00",
+   "note": "first render failed qc (caption too fast), text simplified, re-rendered OK"
   }
  }
 }
