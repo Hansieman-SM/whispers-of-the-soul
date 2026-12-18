@@ -2201,7 +2201,7 @@
   "2026-12-17-A-soul-purpose": {
    "date": "2026-12-17",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-17-A-soul-purpose",
    "metricoolId": 462033648,
@@ -2210,12 +2210,18 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "i3cZD30PXJo"
   },
   "2026-12-17-B-nature": {
    "date": "2026-12-17",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-17-B-nature",
    "metricoolId": 462033910,
@@ -2224,12 +2230,18 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "dthw1yEeg_4"
   },
   "2026-12-17-C-spirit-world": {
    "date": "2026-12-17",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-17-C-spirit-world",
    "metricoolId": 462034213,
@@ -2238,7 +2250,13 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "E4mOJV4KOi8"
   },
   "2026-12-18-B-twin-flames": {
    "date": "2026-12-18",
