@@ -2620,6 +2620,69 @@
    ],
    "publishAt": "2026-12-24T06:30:00-05:00",
    "note": "first render failed qc (caption too fast), text simplified, re-rendered OK"
+  },
+  "2026-12-25-A-soul-purpose": {
+   "date": "2026-12-25",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-25-A-soul-purpose",
+   "metricoolId": 474114260,
+   "uuid": "5311519100527003798",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5311519100527003798",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-25T06:30:00-05:00"
+  },
+  "2026-12-25-B-nature": {
+   "date": "2026-12-25",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-25-B-nature",
+   "metricoolId": 474114283,
+   "uuid": "-7227830908479321037",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-7227830908479321037",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-25T12:00:00-05:00"
+  },
+  "2026-12-25-C-spirit-world": {
+   "date": "2026-12-25",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-25-C-spirit-world",
+   "metricoolId": 474114301,
+   "uuid": "4305168553441054576",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=4305168553441054576",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-25T18:00:00-05:00"
+  },
+  "2026-12-25-music-silent-northern-sky": {
+   "date": "2026-12-25",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-25-music-silent-northern-sky",
+   "metricoolId": 474114807,
+   "uuid": "8084212042886627797",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8084212042886627797",
+   "attempts": 0,
+   "kind": "music",
+   "networks": [
+    "youtube"
+   ],
+   "publishAt": "2026-12-25T21:00:00-05:00"
   }
  }
 }
