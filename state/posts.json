@@ -2261,7 +2261,7 @@
   "2026-12-18-B-twin-flames": {
    "date": "2026-12-18",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-18-B-twin-flames",
    "metricoolId": 463586811,
@@ -2271,12 +2271,18 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "7tm8wnxaEpw"
   },
   "2026-12-18-C-parallel-worlds": {
    "date": "2026-12-18",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-18-C-parallel-worlds",
    "metricoolId": 463586835,
@@ -2286,12 +2292,18 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "bdrGvixgLrM"
   },
   "2026-12-18-music-before-the-dawn": {
    "date": "2026-12-18",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-18-music-before-the-dawn",
    "metricoolId": 463586980,
    "uuid": "3734964031447843721",
@@ -2301,12 +2313,16 @@
    "networks": [
     "youtube"
    ],
-   "publishAt": "2026-12-18T21:00:00-05:00"
+   "publishAt": "2026-12-18T21:00:00-05:00",
+   "networkStatus": {
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "2bno2ovsQNQ"
   },
   "2026-12-18-A-acceptance": {
    "date": "2026-12-18",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "renderAttempts": 2,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-18-A-acceptance",
@@ -2317,7 +2333,13 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "51JByfgGuKg"
   },
   "2026-12-19-B-animals": {
    "date": "2026-12-19",
@@ -2683,6 +2705,24 @@
     "youtube"
    ],
    "publishAt": "2026-12-25T21:00:00-05:00"
+  },
+  "2026-12-26-A-acceptance": {
+   "date": "2026-12-26",
+   "slot": "A",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-26-B-twin-flames": {
+   "date": "2026-12-26",
+   "slot": "B",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-26-C-parallel-worlds": {
+   "date": "2026-12-26",
+   "slot": "C",
+   "status": "scripted",
+   "attempts": 0
   }
  }
 }
