@@ -2709,20 +2709,52 @@
   "2026-12-26-A-acceptance": {
    "date": "2026-12-26",
    "slot": "A",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-26-A-acceptance",
+   "metricoolId": 475682891,
+   "uuid": "2039568112082044050",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2039568112082044050",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-26T06:30:00-05:00",
+   "renderAttempts": 2
   },
   "2026-12-26-B-twin-flames": {
    "date": "2026-12-26",
    "slot": "B",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-26-B-twin-flames",
+   "metricoolId": 475682915,
+   "uuid": "-1353366162030770264",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-1353366162030770264",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-26T12:00:00-05:00",
+   "renderAttempts": 2
   },
   "2026-12-26-C-parallel-worlds": {
    "date": "2026-12-26",
    "slot": "C",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-26-C-parallel-worlds",
+   "metricoolId": 475682927,
+   "uuid": "214962589766271819",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=214962589766271819",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-26T18:00:00-05:00"
   }
  }
 }
