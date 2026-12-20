@@ -2344,7 +2344,7 @@
   "2026-12-19-B-animals": {
    "date": "2026-12-19",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-19-B-animals",
    "metricoolId": 464963287,
    "uuid": "9112772974141066684",
@@ -2354,12 +2354,18 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "UxlyoC7wBWM"
   },
   "2026-12-19-C-life-after-death": {
    "date": "2026-12-19",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-19-C-life-after-death",
    "metricoolId": 464963357,
    "uuid": "-574735273756832288",
@@ -2369,12 +2375,18 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "peshWRPGqEg"
   },
   "2026-12-19-A-letting-go": {
    "date": "2026-12-19",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-19-A-letting-go",
    "metricoolId": 464965850,
    "uuid": "8435342230545514821",
@@ -2385,7 +2397,13 @@
     "instagram",
     "tiktok"
    ],
-   "note": "first render failed QC (caption too fast), text adjusted and re-rendered"
+   "note": "first render failed QC (caption too fast), text adjusted and re-rendered",
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "2JyW7n2fz9s"
   },
   "2026-12-20-A-inner-knowing": {
    "date": "2026-12-20",
