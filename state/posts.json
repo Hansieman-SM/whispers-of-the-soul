@@ -2408,7 +2408,7 @@
   "2026-12-20-A-inner-knowing": {
    "date": "2026-12-20",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-20-A-inner-knowing",
    "metricoolId": 466004442,
    "uuid": "-8540649202776847702",
@@ -2418,12 +2418,18 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "xa3z2rkTNhY"
   },
   "2026-12-20-B-soulmates": {
    "date": "2026-12-20",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-20-B-soulmates",
    "metricoolId": 466004649,
    "uuid": "-6333016011916097198",
@@ -2433,12 +2439,18 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "Qy74eySa70o"
   },
   "2026-12-20-C-dreams": {
    "date": "2026-12-20",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-20-C-dreams",
    "metricoolId": 466004753,
    "uuid": "9139775101418423496",
@@ -2448,17 +2460,27 @@
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "networkStatus": {
+    "instagram": "PUBLISHED",
+    "tiktok": "PUBLISHED",
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "IkUQK_xs4NI"
   },
   "2026-12-20-compilation-week-51": {
    "date": "2026-12-20",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-20-compilation-week-51",
    "metricoolId": 466005917,
    "uuid": "2179782963785453295",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2179782963785453295",
-   "attempts": 0
+   "attempts": 0,
+   "networkStatus": {
+    "youtube": "PUBLISHED"
+   },
+   "youtubeVideoId": "WUJoW5BPScQ"
   },
   "2026-12-21-A-soul-purpose": {
    "date": "2026-12-21",
@@ -2835,6 +2857,24 @@
    "networks": [
     "youtube"
    ]
+  },
+  "2026-12-28-A-inner-knowing": {
+   "date": "2026-12-28",
+   "slot": "A",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-28-B-soulmates": {
+   "date": "2026-12-28",
+   "slot": "B",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-28-C-dreams": {
+   "date": "2026-12-28",
+   "slot": "C",
+   "status": "scripted",
+   "attempts": 0
   }
  }
 }
