@@ -2485,7 +2485,7 @@
   "2026-12-21-A-soul-purpose": {
    "date": "2026-12-21",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-21-A-soul-purpose",
    "metricoolId": 467283112,
    "uuid": "2139092709687774329",
@@ -2500,7 +2500,7 @@
   "2026-12-21-B-nature": {
    "date": "2026-12-21",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-21-B-nature",
    "metricoolId": 467283377,
    "uuid": "-3839355420461281307",
@@ -2515,7 +2515,7 @@
   "2026-12-21-C-angels": {
    "date": "2026-12-21",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-21-C-angels",
    "metricoolId": 467287383,
    "uuid": "9085887761971299679",
@@ -2905,6 +2905,24 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-29-A-soul-purpose": {
+   "date": "2026-12-29",
+   "slot": "A",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-29-B-nature": {
+   "date": "2026-12-29",
+   "slot": "B",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-29-C-angels": {
+   "date": "2026-12-29",
+   "slot": "C",
+   "status": "scripted",
+   "attempts": 0
   }
  }
 }
