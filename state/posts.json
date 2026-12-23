@@ -3001,6 +3001,20 @@
     "tiktok"
    ],
    "publishAt": "2026-12-30T18:00:00-05:00"
+  },
+  "2026-12-30-reflection-turning-year": {
+   "date": "2026-12-30",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-30-reflection-turning-year",
+   "metricoolId": 481952084,
+   "uuid": "8864078457099603806",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8864078457099603806",
+   "attempts": 0,
+   "networks": [
+    "youtube"
+   ],
+   "publishAt": "2026-12-30T20:00:00-05:00"
   }
  }
 }
