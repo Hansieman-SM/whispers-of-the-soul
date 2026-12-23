@@ -2530,7 +2530,7 @@
   "2026-12-22-C-spirit-guides": {
    "date": "2026-12-22",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-22-C-spirit-guides",
    "metricoolId": 469057597,
    "uuid": "8711575051984784681",
@@ -2545,7 +2545,7 @@
   "2026-12-22-A-acceptance": {
    "date": "2026-12-22",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-22-A-acceptance",
    "metricoolId": 469062055,
    "uuid": "-8854015803689514954",
@@ -2560,7 +2560,7 @@
   "2026-12-22-B-twin-flames": {
    "date": "2026-12-22",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-22-B-twin-flames",
    "metricoolId": 469062216,
    "uuid": "5646763685670373295",
@@ -2953,6 +2953,54 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2026-12-30-A-acceptance": {
+   "date": "2026-12-30",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-30-A-acceptance",
+   "metricoolId": 481945366,
+   "uuid": "-3128815119448129383",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3128815119448129383",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-30T06:30:00-05:00"
+  },
+  "2026-12-30-B-twin-flames": {
+   "date": "2026-12-30",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-30-B-twin-flames",
+   "metricoolId": 481945563,
+   "uuid": "3162633307446985709",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=3162633307446985709",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-30T12:00:00-05:00"
+  },
+  "2026-12-30-C-spirit-guides": {
+   "date": "2026-12-30",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-30-C-spirit-guides",
+   "metricoolId": 481945738,
+   "uuid": "-1596890139277704475",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-1596890139277704475",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-30T18:00:00-05:00"
   }
  }
 }
