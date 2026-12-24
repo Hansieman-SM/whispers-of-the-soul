@@ -2625,14 +2625,18 @@
    "slot": "long",
    "status": "scheduled",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-reflection-still-point",
-   "metricoolId": 470771101,
+   "metricoolId": 483662351,
    "uuid": "321002344400768458",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=321002344400768458",
    "attempts": 0,
    "networks": [
     "youtube"
    ],
-   "publishAt": "2026-12-23T20:00:00-05:00"
+   "publishAt": "2026-12-24T04:15:00-05:00",
+   "previousMetricoolIds": [
+    470771101
+   ],
+   "note": "Not published at 24 Dec 02:00 Amsterdam; same post (uuid unchanged) was moved in Metricool at 05:46 Amsterdam to 24 Dec 10:15 Amsterdam (not recorded by a run). Seen PENDING on 24 Dec run."
   },
   "2026-12-24-B-soulmates": {
    "date": "2026-12-24",
@@ -3015,6 +3019,24 @@
     "youtube"
    ],
    "publishAt": "2026-12-30T20:00:00-05:00"
+  },
+  "2026-12-31-A-letting-go": {
+   "date": "2026-12-31",
+   "slot": "A",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-31-B-animals": {
+   "date": "2026-12-31",
+   "slot": "B",
+   "status": "scripted",
+   "attempts": 0
+  },
+  "2026-12-31-C-past-lives": {
+   "date": "2026-12-31",
+   "slot": "C",
+   "status": "scripted",
+   "attempts": 0
   }
  }
 }
