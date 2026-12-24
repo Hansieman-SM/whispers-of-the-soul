@@ -2575,7 +2575,7 @@
   "2026-12-23-B-animals": {
    "date": "2026-12-23",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-B-animals",
    "metricoolId": 470754845,
    "uuid": "4348352966291964566",
@@ -2591,7 +2591,7 @@
   "2026-12-23-C-past-lives": {
    "date": "2026-12-23",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-C-past-lives",
    "metricoolId": 470754874,
    "uuid": "3580472185968805710",
@@ -2607,7 +2607,7 @@
   "2026-12-23-A-letting-go": {
    "date": "2026-12-23",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-A-letting-go",
    "metricoolId": 470760800,
    "uuid": "-8951705365996288652",
@@ -3023,20 +3023,50 @@
   "2026-12-31-A-letting-go": {
    "date": "2026-12-31",
    "slot": "A",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-31-A-letting-go",
+   "metricoolId": 483845930,
+   "uuid": "5288757872694872577",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5288757872694872577",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-31T06:30:00-05:00"
   },
   "2026-12-31-B-animals": {
    "date": "2026-12-31",
    "slot": "B",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-31-B-animals",
+   "metricoolId": 483846093,
+   "uuid": "5998919105515311029",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5998919105515311029",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-31T12:00:00-05:00"
   },
   "2026-12-31-C-past-lives": {
    "date": "2026-12-31",
    "slot": "C",
-   "status": "scripted",
-   "attempts": 0
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-31-C-past-lives",
+   "metricoolId": 483846283,
+   "uuid": "-7357223611596124607",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-7357223611596124607",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2026-12-31T18:00:00-05:00"
   }
  }
 }
