@@ -2623,7 +2623,7 @@
   "2026-12-23-reflection-still-point": {
    "date": "2026-12-23",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-23-reflection-still-point",
    "metricoolId": 483662351,
    "uuid": "321002344400768458",
@@ -2636,7 +2636,8 @@
    "previousMetricoolIds": [
     470771101
    ],
-   "note": "Not published at 24 Dec 02:00 Amsterdam; same post (uuid unchanged) was moved in Metricool at 05:46 Amsterdam to 24 Dec 10:15 Amsterdam (not recorded by a run). Seen PENDING on 24 Dec run."
+   "note": "Not published at 24 Dec 02:00 Amsterdam; same post (uuid unchanged) was moved in Metricool at 05:46 Amsterdam to 24 Dec 10:15 Amsterdam (not recorded by a run). Seen PENDING on 24 Dec run. Published 24 Dec 10:15 Amsterdam (CaSBDpTfI-4).",
+   "youtubeUrl": "https://www.youtube.com/watch?v=CaSBDpTfI-4"
   },
   "2026-12-24-B-soulmates": {
    "date": "2026-12-24",
