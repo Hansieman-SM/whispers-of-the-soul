@@ -3100,6 +3100,21 @@
     "tiktok"
    ],
    "publishAt": "2027-01-01T12:00:00-05:00"
+  },
+  "2027-01-01-music-first-night-moonlit-sea": {
+   "date": "2027-01-01",
+   "slot": "long",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-01-music-first-night-moonlit-sea",
+   "metricoolId": 485301764,
+   "uuid": "3418074345547646636",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=3418074345547646636",
+   "networks": [
+    "youtube"
+   ],
+   "publishAt": "2027-01-01T21:00:00-05:00",
+   "kind": "music"
   }
  }
 }
