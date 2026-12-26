@@ -2642,7 +2642,7 @@
   "2026-12-24-B-soulmates": {
    "date": "2026-12-24",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-24-B-soulmates",
    "metricoolId": 472444769,
    "uuid": "-3793629468615097585",
@@ -2658,7 +2658,7 @@
   "2026-12-24-C-source": {
    "date": "2026-12-24",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-24-C-source",
    "metricoolId": 472444800,
    "uuid": "-6084780394427691176",
@@ -2674,7 +2674,7 @@
   "2026-12-24-A-inner-knowing": {
    "date": "2026-12-24",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-24-A-inner-knowing",
    "metricoolId": 472450388,
    "uuid": "8528052702311108293",
@@ -2691,7 +2691,7 @@
   "2026-12-25-A-soul-purpose": {
    "date": "2026-12-25",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-25-A-soul-purpose",
    "metricoolId": 474114260,
    "uuid": "5311519100527003798",
@@ -2707,7 +2707,7 @@
   "2026-12-25-B-nature": {
    "date": "2026-12-25",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-25-B-nature",
    "metricoolId": 474114283,
    "uuid": "-7227830908479321037",
@@ -2723,7 +2723,7 @@
   "2026-12-25-C-spirit-world": {
    "date": "2026-12-25",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-25-C-spirit-world",
    "metricoolId": 474114301,
    "uuid": "4305168553441054576",
@@ -2739,7 +2739,7 @@
   "2026-12-25-music-silent-northern-sky": {
    "date": "2026-12-25",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-25-music-silent-northern-sky",
    "metricoolId": 474114807,
    "uuid": "8084212042886627797",
@@ -3115,6 +3115,23 @@
    ],
    "publishAt": "2027-01-01T21:00:00-05:00",
    "kind": "music"
+  },
+  "2027-01-01-C-source": {
+   "date": "2027-01-01",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-01-C-source",
+   "metricoolId": 486482082,
+   "uuid": "3403750718849305356",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=3403750718849305356",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "variant": "hook",
+   "publishAt": "2027-01-01T18:00:00-05:00"
   }
  }
 }
