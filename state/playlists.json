@@ -160,23 +160,21 @@
     "nV_LYgMdO5g": "beyondVisible",
     "gvSGMVZitRQ": "beyondVisible",
     "UCH-eKnPNoc": "innerWisdom",
-    "OIjOwkcsZSI": "soulConnections"
+    "OIjOwkcsZSI": "soulConnections",
+    "wYWfzk-JQ0g": "innerWisdom",
+    "9vL9P0PtfvU": "innerWisdom",
+    "YUS_zT7DBNw": "innerWisdom",
+    "NplABgdsZHs": "soulConnections",
+    "7bsck9J2EoM": "soulConnections",
+    "rScZoUl0n64": "soulConnections",
+    "siMz_yX4fiA": "beyondVisible",
+    "JGC8X6pS3ZA": "beyondVisible",
+    "OzXkr3ty4qg": "beyondVisible",
+    "CaSBDpTfI-4": "reflection",
+    "T0XsmWquzPA": "music"
   },
   "accountAlias": "whispers-of-the-soul",
   "composioAccountId": "youtube_shiah-parky",
   "firstRun": "2026-11-29 (manual, 72 videos)",
-  "lastRun": "2026-12-25",
-  "lastError": {
-    "date": "2026-12-25",
-    "error": "YouTube API quotaExceeded (403) on playlistItems.insert",
-    "pending": {
-      "wYWfzk-JQ0g": "innerWisdom",
-      "9vL9P0PtfvU": "innerWisdom",
-      "NplABgdsZHs": "soulConnections",
-      "7bsck9J2EoM": "soulConnections",
-      "siMz_yX4fiA": "beyondVisible",
-      "JGC8X6pS3ZA": "beyondVisible",
-      "CaSBDpTfI-4": "reflection"
-    }
-  }
+  "lastRun": "2026-12-26"
 }
