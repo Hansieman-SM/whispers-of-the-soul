@@ -3181,6 +3181,68 @@
    ],
    "publishAt": "2027-01-02T18:00:00-05:00",
    "variant": "hook"
+  },
+  "2027-01-03-B-twin-flames": {
+   "date": "2027-01-03",
+   "slot": "B",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-03-B-twin-flames",
+   "metricoolId": 487883704,
+   "uuid": "5829490783002643876",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5829490783002643876",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-03T12:00:00-05:00"
+  },
+  "2027-01-03-A-acceptance": {
+   "date": "2027-01-03",
+   "slot": "A",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-03-A-acceptance",
+   "metricoolId": 487887013,
+   "uuid": "-4642056881278795556",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-4642056881278795556",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-03T06:30:00-05:00"
+  },
+  "2027-01-03-C-parallel-worlds": {
+   "date": "2027-01-03",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-03-C-parallel-worlds",
+   "metricoolId": 487887037,
+   "uuid": "-6274898100690008261",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-6274898100690008261",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-03T18:00:00-05:00"
+  },
+  "2027-01-03-compilation-week-1": {
+   "date": "2027-01-03",
+   "slot": "long",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-03-compilation-week-1",
+   "metricoolId": 487887085,
+   "uuid": "-3630462807737154407",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3630462807737154407",
+   "networks": [
+    "youtube"
+   ],
+   "publishAt": "2027-01-03T15:00:00-05:00"
   }
  }
 }
