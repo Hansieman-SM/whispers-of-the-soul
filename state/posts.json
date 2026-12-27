@@ -2754,7 +2754,7 @@
   "2026-12-26-A-acceptance": {
    "date": "2026-12-26",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-26-A-acceptance",
    "metricoolId": 475682891,
@@ -2771,7 +2771,7 @@
   "2026-12-26-B-twin-flames": {
    "date": "2026-12-26",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-26-B-twin-flames",
    "metricoolId": 475682915,
@@ -2788,7 +2788,7 @@
   "2026-12-26-C-parallel-worlds": {
    "date": "2026-12-26",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-26-C-parallel-worlds",
    "metricoolId": 475682927,
