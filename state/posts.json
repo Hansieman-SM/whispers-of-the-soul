@@ -3243,6 +3243,38 @@
     "youtube"
    ],
    "publishAt": "2027-01-03T15:00:00-05:00"
+  },
+  "2027-01-04-A-letting-go": {
+   "date": "2027-01-04",
+   "slot": "A",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-04-A-letting-go",
+   "metricoolId": 489524083,
+   "uuid": "8486083084864146035",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8486083084864146035",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-04T06:30:00-05:00"
+  },
+  "2027-01-04-C-life-after-death": {
+   "date": "2027-01-04",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-04-C-life-after-death",
+   "metricoolId": 489524101,
+   "uuid": "-1315351652927714452",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-1315351652927714452",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-04T18:00:00-05:00"
   }
  }
 }
