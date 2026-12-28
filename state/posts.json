@@ -3275,6 +3275,22 @@
     "tiktok"
    ],
    "publishAt": "2027-01-04T18:00:00-05:00"
+  },
+  "2027-01-04-B-animals": {
+   "date": "2027-01-04",
+   "slot": "B",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-04-B-animals",
+   "metricoolId": 489529168,
+   "uuid": "-6552586559578750866",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-6552586559578750866",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-04T12:00:00-05:00"
   }
  }
 }
