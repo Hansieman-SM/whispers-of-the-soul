@@ -3311,11 +3311,18 @@
   "2027-01-05-B-soulmates": {
    "date": "2027-01-05",
    "slot": "B",
-   "status": "scripted",
-   "release": null,
-   "metricoolId": null,
-   "plannerUrl": null,
-   "attempts": 0
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-05-B-soulmates",
+   "metricoolId": 491645166,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8580241719280776488",
+   "attempts": 0,
+   "uuid": "-8580241719280776488",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-05T12:00:00-05:00"
   },
   "2027-01-05-C-dreams": {
    "date": "2027-01-05",
