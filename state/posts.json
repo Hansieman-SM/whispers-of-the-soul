@@ -2866,7 +2866,7 @@
   "2026-12-28-A-inner-knowing": {
    "date": "2026-12-28",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-28-A-inner-knowing",
    "metricoolId": 478090617,
@@ -2882,7 +2882,7 @@
   "2026-12-28-B-soulmates": {
    "date": "2026-12-28",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-28-B-soulmates",
    "metricoolId": 478090850,
@@ -2898,7 +2898,7 @@
   "2026-12-28-C-dreams": {
    "date": "2026-12-28",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-28-C-dreams",
    "metricoolId": 478091037,
@@ -3291,6 +3291,33 @@
     "tiktok"
    ],
    "publishAt": "2027-01-04T12:00:00-05:00"
+  },
+  "2027-01-05-A-inner-knowing": {
+   "date": "2027-01-05",
+   "slot": "A",
+   "status": "scripted",
+   "release": null,
+   "metricoolId": null,
+   "plannerUrl": null,
+   "attempts": 0
+  },
+  "2027-01-05-B-soulmates": {
+   "date": "2027-01-05",
+   "slot": "B",
+   "status": "scripted",
+   "release": null,
+   "metricoolId": null,
+   "plannerUrl": null,
+   "attempts": 0
+  },
+  "2027-01-05-C-dreams": {
+   "date": "2027-01-05",
+   "slot": "C",
+   "status": "scripted",
+   "release": null,
+   "metricoolId": null,
+   "plannerUrl": null,
+   "attempts": 0
   }
  }
 }
