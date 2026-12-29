@@ -3295,11 +3295,18 @@
   "2027-01-05-A-inner-knowing": {
    "date": "2027-01-05",
    "slot": "A",
-   "status": "scripted",
-   "release": null,
-   "metricoolId": null,
-   "plannerUrl": null,
-   "attempts": 0
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-05-A-inner-knowing",
+   "metricoolId": 491641781,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-2257785980891807659",
+   "attempts": 0,
+   "uuid": "-2257785980891807659",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-05T06:30:00-05:00"
   },
   "2027-01-05-B-soulmates": {
    "date": "2027-01-05",
@@ -3313,11 +3320,18 @@
   "2027-01-05-C-dreams": {
    "date": "2027-01-05",
    "slot": "C",
-   "status": "scripted",
-   "release": null,
-   "metricoolId": null,
-   "plannerUrl": null,
-   "attempts": 0
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-05-C-dreams",
+   "metricoolId": 491642007,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-2749427290590525432",
+   "attempts": 0,
+   "uuid": "-2749427290590525432",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-05T18:00:00-05:00"
   }
  }
 }
