@@ -2946,7 +2946,7 @@
   "2026-12-29-C-angels": {
    "date": "2026-12-29",
    "slot": "C",
-   "status": "partial",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-29-C-angels",
    "metricoolId": 479998837,
@@ -2961,7 +2961,7 @@
    "networkStatus": {
     "instagram": "published",
     "tiktok": "published",
-    "youtube": "error"
+    "youtube": "published"
    },
    "youtubeError": "Quota exceeded for quota metric 'Video Uploads' (Metricool YouTube API project) at 2026-12-29 18:00 NY",
    "retries": [
@@ -2971,9 +2971,13 @@
      "uuid": "81533397742209231",
      "publishAt": "2026-12-30T04:15:00-05:00",
      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=81533397742209231",
-     "note": "created 2026-12-30 02:13 NY (found in Metricool, recorded by daily run)"
+     "note": "created 2026-12-30 02:13 NY (found in Metricool, recorded by daily run)",
+     "status": "published",
+     "youtubeId": "mnEYAWv-PIA",
+     "url": "https://www.youtube.com/shorts/mnEYAWv-PIA"
     }
-   ]
+   ],
+   "youtubeId": "mnEYAWv-PIA"
   },
   "2026-12-30-A-acceptance": {
    "date": "2026-12-30",
