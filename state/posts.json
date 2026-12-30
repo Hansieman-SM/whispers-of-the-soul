@@ -3407,6 +3407,16 @@
     "tiktok"
    ],
    "publishAt": "2027-01-06T18:00:00-05:00"
+  },
+  "2027-01-06-reflection-company-of-animals": {
+   "date": "2027-01-06",
+   "slot": "long",
+   "status": "failed",
+   "attempts": 2,
+   "networks": [
+    "youtube"
+   ],
+   "note": "Render QC failed twice in GitHub Actions on true peak (+4.3 dBFS as 2027-01-06-reflection-quiet-company, +2.7 dBFS under new id/seed). Local audio-only and full-mux test gave -1.1 dBFS (pass), so the overshoot only appears in CI. Not scheduled; Hans informed 2026-12-30."
   }
  }
 }
