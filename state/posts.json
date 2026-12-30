@@ -3355,6 +3355,54 @@
     "tiktok"
    ],
    "publishAt": "2027-01-05T18:00:00-05:00"
+  },
+  "2027-01-06-A-soul-purpose": {
+   "date": "2027-01-06",
+   "slot": "A",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-06-A-soul-purpose",
+   "metricoolId": 493682939,
+   "uuid": "8349180093161623343",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8349180093161623343",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-06T06:30:00-05:00"
+  },
+  "2027-01-06-B-nature": {
+   "date": "2027-01-06",
+   "slot": "B",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-06-B-nature",
+   "metricoolId": 493683166,
+   "uuid": "2838002769381247744",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2838002769381247744",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-06T12:00:00-05:00"
+  },
+  "2027-01-06-C-angels": {
+   "date": "2027-01-06",
+   "slot": "C",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-06-C-angels",
+   "metricoolId": 493683318,
+   "uuid": "5384392378611418931",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=5384392378611418931",
+   "attempts": 0,
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "publishAt": "2027-01-06T18:00:00-05:00"
   }
  }
 }
