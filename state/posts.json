@@ -3039,7 +3039,7 @@
    "networkStatus": {
     "instagram": "published",
     "tiktok": "published",
-    "youtube": "failed"
+    "youtube": "published"
    },
    "youtubeError": "Quota exceeded for quota metric 'Video Uploads' (Metricool YouTube API project) at 2026-12-30 18:00 NY",
    "retries": [
@@ -3050,14 +3050,17 @@
      "publishAt": "2026-12-31T03:45:00-05:00",
      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3065180717144453848",
      "note": "created by daily run 2026-12-31 03:19 NY after YouTube quota error",
-     "status": "scheduled"
+     "status": "published",
+     "youtubeId": "jXgSFY41890",
+     "url": "https://www.youtube.com/shorts/jXgSFY41890"
     }
-   ]
+   ],
+   "youtubeId": "jXgSFY41890"
   },
   "2026-12-30-reflection-turning-year": {
    "date": "2026-12-30",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-30-reflection-turning-year",
    "metricoolId": 495725758,
    "uuid": "8864078457099603806",
@@ -3071,7 +3074,9 @@
     481952084
    ],
    "youtubeError": "Quota exceeded for quota metric 'Video Uploads' (Metricool YouTube API project) at 2026-12-30 20:00 NY",
-   "note": "Moved from 2026-12-30 20:00 NY to 2026-12-31 04:00 NY after quota error (attempt 1)"
+   "note": "Moved from 2026-12-30 20:00 NY to 2026-12-31 04:00 NY after quota error (attempt 1)",
+   "youtubeId": "OQd6cdrpnFU",
+   "url": "https://www.youtube.com/watch?v=OQd6cdrpnFU"
   },
   "2026-12-31-A-letting-go": {
    "date": "2026-12-31",
