@@ -3014,7 +3014,7 @@
   "2026-12-30-C-spirit-guides": {
    "date": "2026-12-30",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-30-C-spirit-guides",
    "metricoolId": 481945738,
    "uuid": "-1596890139277704475",
@@ -3025,21 +3025,43 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2026-12-30T18:00:00-05:00"
+   "publishAt": "2026-12-30T18:00:00-05:00",
+   "networkStatus": {
+    "instagram": "published",
+    "tiktok": "published",
+    "youtube": "failed"
+   },
+   "youtubeError": "Quota exceeded for quota metric 'Video Uploads' (Metricool YouTube API project) at 2026-12-30 18:00 NY",
+   "retries": [
+    {
+     "network": "youtube",
+     "metricoolId": 495725748,
+     "uuid": "-3065180717144453848",
+     "publishAt": "2026-12-31T03:45:00-05:00",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-3065180717144453848",
+     "note": "created by daily run 2026-12-31 03:19 NY after YouTube quota error",
+     "status": "scheduled"
+    }
+   ]
   },
   "2026-12-30-reflection-turning-year": {
    "date": "2026-12-30",
    "slot": "long",
    "status": "scheduled",
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-30-reflection-turning-year",
-   "metricoolId": 481952084,
+   "metricoolId": 495725758,
    "uuid": "8864078457099603806",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=8864078457099603806",
-   "attempts": 0,
+   "attempts": 1,
    "networks": [
     "youtube"
    ],
-   "publishAt": "2026-12-30T20:00:00-05:00"
+   "publishAt": "2026-12-31T04:00:00-05:00",
+   "previousMetricoolIds": [
+    481952084
+   ],
+   "youtubeError": "Quota exceeded for quota metric 'Video Uploads' (Metricool YouTube API project) at 2026-12-30 20:00 NY",
+   "note": "Moved from 2026-12-30 20:00 NY to 2026-12-31 04:00 NY after quota error (attempt 1)"
   },
   "2026-12-31-A-letting-go": {
    "date": "2026-12-31",
