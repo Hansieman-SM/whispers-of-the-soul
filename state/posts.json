@@ -3507,6 +3507,54 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2027-01-08-A-letting-go": {
+   "date": "2027-01-08",
+   "slot": "A",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-08-A-letting-go",
+   "metricoolId": 497407369,
+   "uuid": "-8160683132377085818",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8160683132377085818",
+   "publishAt": "2027-01-08T06:30:00-05:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2027-01-08-B-animals": {
+   "date": "2027-01-08",
+   "slot": "B",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-08-B-animals",
+   "metricoolId": 497407396,
+   "uuid": "7330803344871147940",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=7330803344871147940",
+   "publishAt": "2027-01-08T12:00:00-05:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2027-01-08-C-past-lives": {
+   "date": "2027-01-08",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-08-C-past-lives",
+   "metricoolId": 497407415,
+   "uuid": "6753772142334855300",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=6753772142334855300",
+   "publishAt": "2027-01-08T18:00:00-05:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
