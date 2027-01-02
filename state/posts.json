@@ -3611,6 +3611,38 @@
    ],
    "publishAt": "2027-01-08T21:00:00-05:00",
    "kind": "music"
+  },
+  "2027-01-09-B-soulmates": {
+   "date": "2027-01-09",
+   "slot": "B",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-09-B-soulmates",
+   "metricoolId": 499090406,
+   "uuid": "786252679012044538",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=786252679012044538",
+   "publishAt": "2027-01-09T12:00:00-05:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "2027-01-09-C-source": {
+   "date": "2027-01-09",
+   "slot": "C",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-09-C-source",
+   "metricoolId": 499090663,
+   "uuid": "2630769124613442158",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=2630769124613442158",
+   "publishAt": "2027-01-09T18:00:00-05:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
