@@ -3643,6 +3643,22 @@
     "instagram",
     "tiktok"
    ]
+  },
+  "2027-01-09-A-inner-knowing": {
+   "date": "2027-01-09",
+   "slot": "A",
+   "status": "scheduled",
+   "attempts": 0,
+   "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-09-A-inner-knowing",
+   "metricoolId": 499097552,
+   "uuid": "-8733818445298512802",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=-8733818445298512802",
+   "publishAt": "2027-01-09T06:30:00-05:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  }
 }
