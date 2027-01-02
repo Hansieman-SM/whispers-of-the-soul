@@ -3192,7 +3192,7 @@
   "2027-01-01-music-first-night-moonlit-sea": {
    "date": "2027-01-01",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 1,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-01-music-first-night-moonlit-sea",
    "metricoolId": 499076989,
@@ -3207,7 +3207,9 @@
     485301764
    ],
    "youtubeError": "Quota exceeded for quota metric 'Video Uploads' (Metricool YouTube API project) at 2027-01-01 21:00 NY",
-   "note": "Moved from 2027-01-01 21:00 NY to 2027-01-02 04:00 NY after quota error (attempt 1)"
+   "note": "Moved from 2027-01-01 21:00 NY to 2027-01-02 04:00 NY after quota error (attempt 1)",
+   "youtubeId": "UTWag-QM00M",
+   "url": "https://www.youtube.com/watch?v=UTWag-QM00M"
   },
   "2027-01-01-C-source": {
    "date": "2027-01-01",
