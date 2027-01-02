@@ -3081,7 +3081,7 @@
   "2026-12-31-A-letting-go": {
    "date": "2026-12-31",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-31-A-letting-go",
    "metricoolId": 483845930,
@@ -3092,12 +3092,19 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2026-12-31T06:30:00-05:00"
+   "publishAt": "2026-12-31T06:30:00-05:00",
+   "networkStatus": {
+    "instagram": "published",
+    "tiktok": "published",
+    "youtube": "published"
+   },
+   "url": "https://www.youtube.com/shorts/N5qdYqMQOaY",
+   "youtubeId": "N5qdYqMQOaY"
   },
   "2026-12-31-B-animals": {
    "date": "2026-12-31",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-31-B-animals",
    "metricoolId": 483846093,
@@ -3108,12 +3115,19 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2026-12-31T12:00:00-05:00"
+   "publishAt": "2026-12-31T12:00:00-05:00",
+   "networkStatus": {
+    "instagram": "published",
+    "tiktok": "published",
+    "youtube": "published"
+   },
+   "url": "https://www.youtube.com/shorts/LX3onz7vM8U",
+   "youtubeId": "LX3onz7vM8U"
   },
   "2026-12-31-C-past-lives": {
    "date": "2026-12-31",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2026-12-31-C-past-lives",
    "metricoolId": 483846283,
@@ -3124,12 +3138,19 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2026-12-31T18:00:00-05:00"
+   "publishAt": "2026-12-31T18:00:00-05:00",
+   "networkStatus": {
+    "instagram": "published",
+    "tiktok": "published",
+    "youtube": "published"
+   },
+   "url": "https://www.youtube.com/shorts/u8tfG8fKXxs",
+   "youtubeId": "u8tfG8fKXxs"
   },
   "2027-01-01-A-inner-knowing": {
    "date": "2027-01-01",
    "slot": "A",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-01-A-inner-knowing",
    "metricoolId": 485293522,
@@ -3140,12 +3161,17 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2027-01-01T06:30:00-05:00"
+   "publishAt": "2027-01-01T06:30:00-05:00",
+   "networkStatus": {
+    "youtube": "published",
+    "instagram": "published",
+    "tiktok": "published"
+   }
   },
   "2027-01-01-B-soulmates": {
    "date": "2027-01-01",
    "slot": "B",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-01-B-soulmates",
    "metricoolId": 485293538,
@@ -3156,27 +3182,37 @@
     "instagram",
     "tiktok"
    ],
-   "publishAt": "2027-01-01T12:00:00-05:00"
+   "publishAt": "2027-01-01T12:00:00-05:00",
+   "networkStatus": {
+    "youtube": "published",
+    "instagram": "published",
+    "tiktok": "published"
+   }
   },
   "2027-01-01-music-first-night-moonlit-sea": {
    "date": "2027-01-01",
    "slot": "long",
    "status": "scheduled",
-   "attempts": 0,
+   "attempts": 1,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-01-music-first-night-moonlit-sea",
-   "metricoolId": 485301764,
+   "metricoolId": 499076989,
    "uuid": "3418074345547646636",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7965951&openWithPostUuid=3418074345547646636",
    "networks": [
     "youtube"
    ],
-   "publishAt": "2027-01-01T21:00:00-05:00",
-   "kind": "music"
+   "publishAt": "2027-01-02T04:00:00-05:00",
+   "kind": "music",
+   "previousMetricoolIds": [
+    485301764
+   ],
+   "youtubeError": "Quota exceeded for quota metric 'Video Uploads' (Metricool YouTube API project) at 2027-01-01 21:00 NY",
+   "note": "Moved from 2027-01-01 21:00 NY to 2027-01-02 04:00 NY after quota error (attempt 1)"
   },
   "2027-01-01-C-source": {
    "date": "2027-01-01",
    "slot": "C",
-   "status": "scheduled",
+   "status": "published",
    "attempts": 0,
    "release": "https://github.com/Hansieman-SM/whispers-of-the-soul/releases/tag/2027-01-01-C-source",
    "metricoolId": 486482082,
@@ -3188,7 +3224,12 @@
     "tiktok"
    ],
    "variant": "hook",
-   "publishAt": "2027-01-01T18:00:00-05:00"
+   "publishAt": "2027-01-01T18:00:00-05:00",
+   "networkStatus": {
+    "youtube": "published",
+    "instagram": "published",
+    "tiktok": "published"
+   }
   },
   "2027-01-02-A-soul-purpose": {
    "date": "2027-01-02",
