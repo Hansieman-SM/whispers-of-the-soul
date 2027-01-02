@@ -196,5 +196,6 @@
   "accountAlias": "whispers-of-the-soul",
   "composioAccountId": "youtube_shiah-parky",
   "firstRun": "2026-11-29 (manual, 72 videos)",
-  "lastRun": "2027-01-01"
+  "lastRun": "2027-01-02",
+  "lastError": "2027-01-02: YouTube quotaExceeded bij toevoegen; 4 video's blijven open (IOStKXM8vyU, RMTx3UZwOtM, ZhC1J5EyUlc, UTWag-QM00M) – volgende run probeert opnieuw"
 }
